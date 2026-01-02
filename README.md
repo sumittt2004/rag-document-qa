@@ -31,7 +31,7 @@ This project demonstrates a modern approach to document understanding using Larg
 
 **Conversation History**: Maintains context throughout your session
 
-> 💡 **Live Demo**: [Coming Soon - Deploy to Streamlit Cloud]
+> 💡 **Live Demo**: [(https://srag-document.streamlit.app/) 🚀]
 
 ### Screenshots
 
