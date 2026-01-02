@@ -1,0 +1,25 @@
+﻿# Environment variables - NEVER commit API keys!
+.env
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+*.egg-info/
+# Streamlit
+.streamlit/
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS
+.DS_Store
+Thumbs.db
+# Test documents
+documents/*.pdf
